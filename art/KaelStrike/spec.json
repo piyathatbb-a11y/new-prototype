@@ -1,0 +1,22 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "Kael",
+  "subject": "young adult fantasy knight",
+  "identity": "handsome determined swordsman with windswept short silver-white hair, vivid long royal cobalt scarf streaming behind to left, navy blue steel plate armor edged in antique brass, bright cyan crystalline longsword in right hand angled diagonally up forward to the right, sturdy dark boots, low battle stance, anime fantasy action RPG, stylized 4 heads tall",
+  "pose": null,
+  "recap": "young adult fantasy knight (handsome determined swordsman with windswept short silver-white hair, vivid long royal cobalt scarf streaming behind to left, navy blue steel plate armor edged in antique brass, bright cyan crystalline longsword in right hand angled diagonally up forward to the right, sturdy dark boots, low battle stance, anime fantasy action RPG, stylized 4 heads tall)",
+  "facing": "right",
+  "facing_parts": null,
+  "view": null,
+  "class": "hero",
+  "finish": "pixel",
+  "key": "#FF00FF",
+  "genre": "high-detail fantasy pixel-art action RPG",
+  "pronoun": "they",
+  "identity_ref": null,
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

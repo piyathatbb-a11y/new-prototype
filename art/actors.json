@@ -1,0 +1,46 @@
+[
+  {
+    "key": "Kael",
+    "w": 123,
+    "h": 96,
+    "warnings": [
+      "the subject is too wide for the hero framing: scaled to fit the width, 775 px tall instead of 788 px"
+    ]
+  },
+  {
+    "key": "KaelStrike",
+    "w": 200,
+    "h": 77,
+    "warnings": [
+      "the subject is too wide for the hero framing: scaled to fit the width, 382 px tall instead of 788 px"
+    ]
+  },
+  {
+    "key": "KaelStride",
+    "w": 108,
+    "h": 96,
+    "warnings": [
+      "the subject is upscaled x1.11 (709 px source height): detail will be soft; ask the route for a larger figure"
+    ]
+  },
+  {
+    "key": "Wisp",
+    "w": 110,
+    "h": 76,
+    "warnings": [
+      "37.8% of the subject's colours lean to the key #FF00FF (more than 0.5%): check that those parts survive keying; for purple or pink designs use --key green or blue"
+    ]
+  },
+  {
+    "key": "Atlas",
+    "w": 125,
+    "h": 128,
+    "warnings": []
+  },
+  {
+    "key": "Thorn",
+    "w": 115,
+    "h": 73,
+    "warnings": []
+  }
+]

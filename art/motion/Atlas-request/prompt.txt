@@ -1,0 +1,19 @@
+Create exactly ONE image of 1536 x 1024 points: a sheet with six drawings of one figure, two rows of three, read from left to right, then the next row.
+
+The FIRST attached picture is the finished sprite of this figure, enlarged, already accepted: a massive moss covered stone sentinel with a single orange eye slit under a two horn gold helmet, with an orange chest crystal, big stone gauntlets. All six drawings are this same figure by the same hand, in side view, facing LEFT, with the same shapes, materials, markings and colours, the same outline, the same face and the same amount of detail.
+
+The SECOND attached picture is exactly as large as your sheet and shows the same figure once, at the size it must have in your sheet, on square pixels of 4 x 4 points. It is only a measure: head, body, limbs and held things of all drawings are exactly as large as there. Do not repeat its stance: every drawing has a pose of its own.
+
+The sheet shows six strong key poses for a battle stance and anticipation, facing left:
+1. The golem stands guarding in his ready pose.
+2. He straightens his shoulders slowly, fists curl in toward his belt.
+3. He pounds both fists together at his chest.
+4. He leans back swinging one huge fist above his head.
+5. He is low and leaning forward with the huge fist smashing into the earth at the left in front of the feet.
+6. He starts to rise with the fist still leaning into the ground.
+
+In every drawing: two arms, two legs, fists, same armor plates and horns. Feet planted in precisely the same places, short thick legs.
+
+What stands on the ground stands on one invisible line in each row; what is in the air hangs above that line. There is empty ground between the drawings: none touches its neighbour or the edge, nothing is cut off. Clear strong silhouettes and true weight, like the key drawings of a master animator: the hips lead, loose cloth, hair and tails follow a moment later.
+
+Crisp pixel art in exactly the manner of the finished sprite: the same number of clear tones to a material, clusters of the same size, the same kind of outline, strong contrast. No blur, no motion blur, no soft gradients, no glow, no grain, no dithering, no single stray pixels. The ground is one flat colour, pure magenta (255, 0, 255), everywhere, also between the limbs. No magenta on the figure. No shadow, no dust, no sparks, no arc of a blow, no text, no numbers, no frames, no lines between the drawings.

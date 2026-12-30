@@ -1,0 +1,165 @@
+{
+  "schema": "generate2dmap.scene_snapshot.v1",
+  "runtime": {
+    "name": "map-runtime",
+    "version": "1.1.2"
+  },
+  "world": {
+    "width": 640,
+    "height": 360,
+    "actorRadius": 8,
+    "ySquash": 0.5,
+    "cell": 4,
+    "tickHz": 60,
+    "solids": 1,
+    "portals": 0,
+    "oneWay": false
+  },
+  "actor": {
+    "x": 52,
+    "y": 177,
+    "valid": true,
+    "facing": [
+      0,
+      -1
+    ],
+    "latched": [],
+    "travelled": 76.8,
+    "pathLength": 0
+  },
+  "ready": true,
+  "error": null,
+  "tick": 95,
+  "title": "Emerald Frontier",
+  "source": {
+    "file": "map.json",
+    "sha256": "319bd325f62cf6f19ef4ec34b9fc3d170aa326edd4d86f3659c65e57e866ed33",
+    "schema": "generate2dmap.map_bundle.v2"
+  },
+  "start": "west",
+  "speed": 96,
+  "zoom": 2,
+  "debug": false,
+  "assets": {
+    "total": 1,
+    "loaded": 1,
+    "failed": []
+  },
+  "drawOrder": [],
+  "exitsFired": [],
+  "interactionsReached": [],
+  "events": [
+    {
+      "tick": 0,
+      "type": "arrive",
+      "id": "west"
+    },
+    {
+      "tick": 6,
+      "type": "arrive",
+      "id": "west"
+    },
+    {
+      "tick": 20,
+      "type": "arrive",
+      "id": "west"
+    },
+    {
+      "tick": 36,
+      "type": "arrive",
+      "id": "west"
+    },
+    {
+      "tick": 49,
+      "type": "arrive",
+      "id": "west"
+    },
+    {
+      "tick": 61,
+      "type": "arrive",
+      "id": "west"
+    },
+    {
+      "tick": 61,
+      "type": "routes",
+      "ok": true,
+      "failing": 0
+    },
+    {
+      "tick": 68,
+      "type": "arrive",
+      "id": "west"
+    }
+  ],
+  "routes": {
+    "ok": true,
+    "speed": 96,
+    "budget": 1.6,
+    "tickHz": 60,
+    "cell": 4,
+    "spawns": [
+      {
+        "id": "west",
+        "valid": true,
+        "reachableCells": 2319
+      }
+    ],
+    "results": [
+      {
+        "target": "spring",
+        "kind": "interaction",
+        "from": "west",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 162,
+        "distance": 259.176,
+        "maxStep": 1.6,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          290,
+          98
+        ]
+      },
+      {
+        "target": "chest",
+        "kind": "interaction",
+        "from": "west",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 167,
+        "distance": 266.832,
+        "maxStep": 1.6,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          294,
+          278
+        ]
+      },
+      {
+        "target": "gate",
+        "kind": "interaction",
+        "from": "west",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 340,
+        "distance": 542.769,
+        "maxStep": 1.6,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          538,
+          166
+        ]
+      }
+    ],
+    "portals": []
+  }
+}

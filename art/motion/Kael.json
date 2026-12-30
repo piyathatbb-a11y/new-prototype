@@ -1,0 +1,31 @@
+{
+  "sprite": "Kael.png",
+  "who": "a silver haired swordsman in cobalt and gold armor with a long split blue scarf blowing to the left, in his nearer hand a single cyan sword with golden crossguard. His far hand holds nothing",
+  "view": "in side view, facing RIGHT",
+  "measure": [
+    54,
+    0,
+    85,
+    26
+  ],
+  "keep": "both boots remain identically planted and spaced wide, the same face in profile and armor, same height and head size, only the head torso scarf and sword move, follow the reference design exactly",
+  "moves": {
+    "stance": {
+      "what": "six strong key poses for a battle stance and anticipation, facing right",
+      "keys": [
+        "He holds ready in the low stance with the blade at a rising diagonal pointing right and both scarf tails trailing behind.",
+        "He takes a breath and rises a little at the knees, the sword dips toward the horizon as the two long scarf tails billow high behind his neck.",
+        "He straightens a touch taller, tips the blade higher, the scarf tails rise far up in the wind in an S shape.",
+        "He lowers his head and settles into his stance, sword pointed diagonally up and the tails reach straight left.",
+        "He brings the sword upright in front of his face in a guard stance, hand at his chest, scarf falls close behind his back.",
+        "Bending both knees he raises his sword arm high over his head, winding up for a massive downward strike. His scarf trails down behind him."
+      ],
+      "order": "k1 k2 k3 k4 k5 k6"
+    }
+  },
+  "sheets": {
+    "k": {
+      "keys": "stance"
+    }
+  }
+}

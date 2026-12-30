@@ -1,0 +1,14 @@
+{
+  "name": "unit-hunter-fractured-measures",
+  "private": true,
+  "type": "module",
+  "version": "0.2.0",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/rules.test.mjs tests/server.test.mjs",
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

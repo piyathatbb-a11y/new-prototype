@@ -1,0 +1,159 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.1.3"
+  },
+  "created": "2026-12-30T07:23:01.701Z",
+  "name": "Kael",
+  "subject": "young adult fantasy knight",
+  "identity_recap": "young adult fantasy knight (handsome determined swordsman with windswept short silver-white hair, vivid long royal cobalt scarf streaming behind to left, navy blue steel plate armor edged in antique brass, bright cyan crystalline longsword in right hand angled diagonally up forward to the right, sturdy dark boots, low battle stance, anime fantasy action RPG, stylized 4 heads tall)",
+  "facing": "right",
+  "view": "side view (profile to three-quarter)",
+  "finish": "pixel",
+  "class": "hero",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 788,
+    "top_margin_px": 138,
+    "lead_px": 0,
+    "preset": "hero",
+    "subject_bbox": [
+      16,
+      138,
+      1008,
+      520
+    ],
+    "anchor": [
+      355.0,
+      520.0
+    ],
+    "opaque_area_px": 122152,
+    "width_limited": true
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "a2410b4e28bfe3b692a36edce5b60b552fed279cc1658486f6268e16b1af2b8e",
+      "bytes": 243111,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "2e757c6a3e97ee62dcf6118235429f4c86acc1605f4c5f151917a08771c41ef2",
+      "bytes": 283519,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "025c89bfe37052fa852a71ea37f68baea50b833eddde597791da51bb31f4db21",
+      "bytes": 1391503,
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "7c6ac66fd52f996cffe412051cfc08f8b1661423805cfef159f98cbb8ccad5d7",
+      "bytes": 1224
+    },
+    "prompt": null
+  },
+  "references": [],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "source_subject_bbox": [
+      48,
+      248,
+      1503,
+      807
+    ],
+    "crop_box": [
+      42,
+      242,
+      1509,
+      813
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.681786941580756,
+    "offset": [
+      -16.725773195876286,
+      -31.083161512027488
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 3634,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host_image",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "KaelStrike.png",
+    "source_sha256": "025c89bfe37052fa852a71ea37f68baea50b833eddde597791da51bb31f4db21",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        253.0,
+        4.0,
+        251.0
+      ],
+      "source": "border_median",
+      "valid": true,
+      "ring_share": 1.0,
+      "coverage": 0.8305886586507162,
+      "distance_from_declared": 6.0
+    },
+    "quality": "soft",
+    "interior_despill": false,
+    "qa": {
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.027733854624636296,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 264983
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.000103,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": [
+    "the subject is too wide for the hero framing: scaled to fit the width, 382 px tall instead of 788 px"
+  ]
+}

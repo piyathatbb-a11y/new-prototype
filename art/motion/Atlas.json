@@ -1,0 +1,31 @@
+{
+  "sprite": "Atlas.png",
+  "who": "a massive moss covered stone sentinel with a single orange eye slit under a two horn gold helmet, with an orange chest crystal, big stone gauntlets",
+  "view": "in side view, facing LEFT",
+  "measure": [
+    15,
+    0,
+    51,
+    43
+  ],
+  "keep": "two arms, two legs, fists, same armor plates and horns. Feet planted in precisely the same places, short thick legs",
+  "moves": {
+    "stance": {
+      "what": "six strong key poses for a battle stance and anticipation, facing left",
+      "keys": [
+        "The golem stands guarding in his ready pose.",
+        "He straightens his shoulders slowly, fists curl in toward his belt.",
+        "He pounds both fists together at his chest.",
+        "He leans back swinging one huge fist above his head.",
+        "He is low and leaning forward with the huge fist smashing into the earth at the left in front of the feet.",
+        "He starts to rise with the fist still leaning into the ground."
+      ],
+      "order": "k1 k2 k3 k4 k5 k6"
+    }
+  },
+  "sheets": {
+    "k": {
+      "keys": "stance"
+    }
+  }
+}

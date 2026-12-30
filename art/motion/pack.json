@@ -1,0 +1,186 @@
+{
+  "art_source": "host_image",
+  "route": "Codex image_gen",
+  "requested": "host default",
+  "model": null,
+  "estimateUsd": null,
+  "files": {
+    "art/motion/Kael-source.png": "3ab31911ad8634874ec1a3ea5f42026de031317e3af7081e44d9017e9c71ac13",
+    "art/motion/Thorn-source.png": "e3ff47249a88d5eb6fc6de77f2db07a3b98218774448b96822e21580568715dd",
+    "art/motion/Wisp-source.png": "72182e23b629d7271f207198906ec91a681f400ab8fe2f34eca736aff4013b97",
+    "art/motion/Atlas-source.png": "181fa26f8bd4a2def66167eefec8a56d5e35bd8da58c32f8cdde8ecd25b21a7d",
+    "art/motion/blade-source.png": "ecb5c69f0d2a9eb7789dce8b225eb92e5ee82f95a6cf8c398b1b78d53f072010",
+    "art/motion/nova-source.png": "b88b5646205a79dcac6b108efb90032a10df4e74758519bada6da47b2cc3bfc6",
+    "art/motion/sigils-source.png": "976f7d696ddaa2dc849353b411a3d669fb85a15c1e5db7d00bcc8081e85f7501"
+  },
+  "checks": [
+    {
+      "id": "Kael",
+      "i": 0,
+      "count": 54807,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Kael",
+      "i": 1,
+      "count": 52429,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Kael",
+      "i": 2,
+      "count": 53836,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Kael",
+      "i": 3,
+      "count": 52427,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Kael",
+      "i": 4,
+      "count": 49218,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Kael",
+      "i": 5,
+      "count": 52238,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Thorn",
+      "i": 0,
+      "count": 68034,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Thorn",
+      "i": 1,
+      "count": 67233,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Thorn",
+      "i": 2,
+      "count": 65070,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Thorn",
+      "i": 3,
+      "count": 49991,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Thorn",
+      "i": 4,
+      "count": 54075,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Thorn",
+      "i": 5,
+      "count": 52707,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Wisp",
+      "i": 0,
+      "count": 46955,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Wisp",
+      "i": 1,
+      "count": 41001,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Wisp",
+      "i": 2,
+      "count": 38076,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Wisp",
+      "i": 3,
+      "count": 29710,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Wisp",
+      "i": 4,
+      "count": 47936,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Wisp",
+      "i": 5,
+      "count": 42791,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Atlas",
+      "i": 0,
+      "count": 81366,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Atlas",
+      "i": 1,
+      "count": 80785,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Atlas",
+      "i": 2,
+      "count": 73107,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Atlas",
+      "i": 3,
+      "count": 78259,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Atlas",
+      "i": 4,
+      "count": 83456,
+      "spill": 0,
+      "clipped": 0
+    },
+    {
+      "id": "Atlas",
+      "i": 5,
+      "count": 85129,
+      "spill": 0,
+      "clipped": 0
+    }
+  ]
+}

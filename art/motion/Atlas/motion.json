@@ -1,0 +1,42 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "1.1.3"
+ },
+ "name": "rest",
+ "frames": null,
+ "picked": {
+  "mode": "breath",
+  "rowTakenOut": 96,
+  "cost": 50,
+  "cellsThatChange": 13291
+ },
+ "videoFrames": [],
+ "flipped": false,
+ "trimmedTo": null,
+ "madeFrom": {
+  "sprite": "public\\Atlas.png",
+  "sha256": "be6889b3d879dc7a59241c34d202827940b2d4603e4ab7a2f2ac95f7dbc0a21b"
+ },
+ "durationsMs": [
+  620,
+  520
+ ],
+ "totalMs": 1140,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  127,
+  130
+ ],
+ "anchor": [
+  62.0,
+  129.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  13291,
+  13291
+ ]
+}

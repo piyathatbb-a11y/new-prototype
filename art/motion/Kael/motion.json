@@ -1,0 +1,42 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "1.1.3"
+ },
+ "name": "breath",
+ "frames": null,
+ "picked": {
+  "mode": "breath",
+  "rowTakenOut": 81,
+  "cost": 13,
+  "cellsThatChange": 11230
+ },
+ "videoFrames": [],
+ "flipped": false,
+ "trimmedTo": null,
+ "madeFrom": {
+  "sprite": "public\\Kael.png",
+  "sha256": "2f9c5c4757920dd45b12ab264ec6984426490268f905b3e9c3fbdb3eb76a9fd5"
+ },
+ "durationsMs": [
+  620,
+  520
+ ],
+ "totalMs": 1140,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  125,
+  98
+ ],
+ "anchor": [
+  20.5,
+  97.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  11230,
+  11230
+ ]
+}

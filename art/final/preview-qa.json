@@ -1,0 +1,240 @@
+{
+  "schema": "generate2dmap.scene_preview_qa.v1",
+  "status": "pass",
+  "method": "build_scene_preview: bundle files resolved relative to the bundle and checked against their sha256 when given; collision read through forge_nav (the D2 blocking set; tile collision converted into world solids, material classes into BLOCK and one_way pixel planes); tiles layers pre-rendered from tileset manifests; art found in the D6 order and embedded as data URIs; map-runtime.mjs inlined verbatim; the page scanned for anything that loads from outside it; size gate; optional headless-Chromium run (--verify).",
+  "notProven": [
+    "Collision is forge_nav's D2 blocking set and the page walks it with map-runtime.mjs, which mirrors forge_nav rule for rule; their agreement is tested on synthetic fixtures (tests/test_map_runtime_js.py), not on this map. Rotated shapes can differ by one ulp of sin and cos between a browser and Python.",
+    "Without --verify, or when it prints SKIPPED, the page was assembled and scanned but never run in a browser.",
+    "The actor is a debug marker sized from collision.actorRadius, not character art; animation, lights, atmosphere, stage data, camera bounds and occluder masks are not drawn.",
+    "Draw order is whole-object Y-sort by (sortY, x, id); per-pixel occlusion, fades and cut-aways are not simulated.",
+    "Route checks walk the forge_nav grid with the runtime walker at --speed; an engine controller (acceleration, physics colliders, other speeds) may behave differently. one_way material blocks moving down onto it on every map (N11); a top-down map should not use it.",
+    "Footprint samples lie half a nav cell apart (N10): a solid thinner than that can fall between the samples of the footprint's rim; the actor's centre path is tested exactly (thin-gap rule).",
+    "Only headless Chromium is exercised (with --verify); other browsers, devices and touch input are not tested."
+  ],
+  "checks": [
+    {
+      "id": "html-size",
+      "status": "pass",
+      "value": 979433,
+      "threshold": 16000000
+    },
+    {
+      "id": "external-references",
+      "status": "pass",
+      "value": [],
+      "threshold": []
+    },
+    {
+      "id": "ascii-only",
+      "status": "pass",
+      "value": true,
+      "threshold": true
+    },
+    {
+      "id": "single-inline-script",
+      "status": "pass",
+      "value": true,
+      "threshold": true
+    },
+    {
+      "id": "runtime-inlined",
+      "status": "pass",
+      "value": "map-runtime.mjs",
+      "threshold": null
+    },
+    {
+      "id": "object-art",
+      "status": "pass",
+      "value": [],
+      "threshold": []
+    },
+    {
+      "id": "browser-verify",
+      "status": "pass",
+      "value": "152.0.7977.42",
+      "threshold": null
+    },
+    {
+      "id": "browser-page-errors",
+      "status": "pass",
+      "value": [],
+      "threshold": []
+    },
+    {
+      "id": "browser-network-requests",
+      "status": "pass",
+      "value": [],
+      "threshold": []
+    },
+    {
+      "id": "browser-assets-loaded",
+      "status": "pass",
+      "value": {
+        "total": 1,
+        "loaded": 1,
+        "failed": []
+      },
+      "threshold": null
+    },
+    {
+      "id": "browser-keyboard-walk",
+      "status": "pass",
+      "value": [
+        {
+          "key": "ArrowRight",
+          "free": true,
+          "moved": 20.799999999999983
+        },
+        {
+          "key": "ArrowLeft",
+          "free": true,
+          "moved": 19.200000000000017
+        },
+        {
+          "key": "ArrowDown",
+          "free": true,
+          "moved": 19.199999999999932
+        },
+        {
+          "key": "ArrowUp",
+          "free": true,
+          "moved": 17.599999999999937
+        }
+      ],
+      "threshold": null
+    },
+    {
+      "id": "browser-routes",
+      "status": "pass",
+      "value": [],
+      "threshold": []
+    },
+    {
+      "id": "browser-y-sort",
+      "status": "skipped",
+      "value": {
+        "status": "skipped",
+        "reason": "no object art is opaque where the marker would stand behind it"
+      },
+      "threshold": null
+    },
+    {
+      "id": "build-warnings",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    }
+  ],
+  "inputs": [
+    {
+      "path": "../../public/map.json",
+      "sha256": "319bd325f62cf6f19ef4ec34b9fc3d170aa326edd4d86f3659c65e57e866ed33",
+      "bytes": 2365
+    },
+    {
+      "path": "../../public/terrain.png",
+      "sha256": "a2ad8098eb45d15f3ae780b3c090f1b3759f035c4b591d6c4a30c54987ce49d4",
+      "bytes": 652655
+    }
+  ],
+  "outputs": [
+    {
+      "path": "preview.html",
+      "sha256": "ede1fd7b98eeb257b998a98045341fdf339a658badbac1a7c7b462fbfd40e626",
+      "bytes": 979433
+    },
+    {
+      "path": "scene-snapshot.json",
+      "sha256": "d54872851b6902bdb8426560ba6efeafccce63e42856468c4ef22ba4c55611f6",
+      "bytes": 2962
+    },
+    {
+      "path": "preview-screen.png",
+      "sha256": "e201fd619024a62054d6c020b546eac3663527852344d1aea34295f47eda0ddc",
+      "bytes": 724642
+    },
+    {
+      "path": "preview-debug.png",
+      "sha256": "20b8ff7cdc597438b58b2b6ddbeb59368397a4f6bdd6f3b6f1f70ff1ad4693c0",
+      "bytes": 757360
+    }
+  ],
+  "tool": {
+    "name": "build_scene_preview",
+    "version": "1.1.3"
+  },
+  "preview": {
+    "file": "preview.html",
+    "bytes": 979433,
+    "sha256": "ede1fd7b98eeb257b998a98045341fdf339a658badbac1a7c7b462fbfd40e626",
+    "runtime": {
+      "file": "map-runtime.mjs",
+      "version": "1.1.2",
+      "sha256": "c1fc3d9bf15cfa53fdfeb050ce4252f7ace4c923066ca4e135dea576e7445273"
+    },
+    "world": [
+      640,
+      360
+    ],
+    "zoom": 2,
+    "speed": 96.0,
+    "actorHeight": 36.0,
+    "actorRadius": 8,
+    "ySquash": 0.5,
+    "start": "west",
+    "layers": [
+      {
+        "name": "grove",
+        "source": "image",
+        "size": [
+          640,
+          360
+        ]
+      },
+      {
+        "name": "objects",
+        "source": "objects"
+      }
+    ],
+    "drawOrder": [],
+    "objectArt": {
+      "object.image": 0,
+      "props": 0,
+      "prop-pack": 0,
+      "occluder.source": 0,
+      "missing": []
+    },
+    "counts": {
+      "objects": 0,
+      "portals": 0,
+      "spawns": 1,
+      "interactions": 3,
+      "anchors": 0
+    },
+    "images": {
+      "count": 1,
+      "bytes": 652655
+    },
+    "materialMap": null,
+    "collision": {
+      "collisionSolids": 0,
+      "rects": 1,
+      "footprints": 0,
+      "tileSolids": 0,
+      "blockingMaterialClasses": []
+    },
+    "hashes": {
+      "checked": 0,
+      "unchecked": 1
+    }
+  },
+  "warnings": [],
+  "verify": {
+    "status": "pass",
+    "browser": "152.0.7977.42",
+    "routesOk": true,
+    "routes": 3,
+    "failing": [],
+    "ysort": "skipped"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schema": "generate2dmap.nav_report.v1",
+  "status": "pass",
+  "method": "plan Appendix C validity (centre + 8 footprint samples against walk regions, solids, object footprints scaled once, tile collision and material classes) on a grid of cell max(1, round(r/2)) px; 4-neighbour moves open when segmentClear holds between node centres (samples every cell/2, plus the exact thin-gap centre path and one_way direction); BFS from every spawn and portal arrival to every interaction, exit, anchor slot and approach point",
+  "notProven": [
+    "that the collision data matches the painted art",
+    "positions closer than one grid cell to a blocker (the grid samples cell centres)",
+    "runtime movement code: map-runtime.mjs parity is tested during integration",
+    "links to maps not passed with --link"
+  ],
+  "checks": [
+    {
+      "id": "starts_valid",
+      "status": "pass",
+      "value": {
+        "starts": 1,
+        "blocked": []
+      },
+      "threshold": {
+        "blocked": 0
+      }
+    },
+    {
+      "id": "targets_reachable",
+      "status": "pass",
+      "value": {
+        "reachable": 3,
+        "total": 3,
+        "unreachable": []
+      },
+      "threshold": {
+        "unreachable": 0
+      }
+    },
+    {
+      "id": "portals_inside_world",
+      "status": "pass",
+      "value": {
+        "outside": []
+      },
+      "threshold": {
+        "outside": 0
+      }
+    },
+    {
+      "id": "arrivals_outside_triggers",
+      "status": "pass",
+      "value": {
+        "problems": 0
+      },
+      "threshold": {
+        "problems": 0
+      }
+    },
+    {
+      "id": "reciprocal_links",
+      "status": "pass",
+      "value": {
+        "links": [],
+        "notChecked": []
+      },
+      "threshold": {
+        "errors": 0
+      }
+    },
+    {
+      "id": "thin_gaps",
+      "status": "pass",
+      "value": 0,
+      "threshold": "reported: moves the thin-gap rule closed although every footprint sample was valid"
+    },
+    {
+      "id": "unreachable_walkable_area",
+      "status": "pass",
+      "value": {
+        "pockets": 0,
+        "cells": 0
+      },
+      "threshold": "reported"
+    },
+    {
+      "id": "blocked_rects_union",
+      "status": "pass",
+      "value": {
+        "rects": 129,
+        "blockedCells": 12081
+      },
+      "threshold": "union == blocked cells"
+    },
+    {
+      "id": "footprints_scaled_once",
+      "status": "pass",
+      "value": {
+        "objectSolids": 0
+      },
+      "threshold": "object footprint x scale, never inflated by the actor radius"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "../../public/map.json",
+      "sha256": "d90242c1dacd9ae74220f14c2be3c265252b8d6b7f15da0e9446cca3a3b0e6ae",
+      "bytes": 2365
+    },
+    {
+      "path": "../../public/terrain.png",
+      "sha256": "a2ad8098eb45d15f3ae780b3c090f1b3759f035c4b591d6c4a30c54987ce49d4",
+      "bytes": 652655
+    }
+  ],
+  "outputs": [
+    {
+      "path": "nav-grid.json",
+      "sha256": "59bd9ec26f09fcdc51f943aade26f54da4357960854dc1b533b3cf7ac8c350d2",
+      "bytes": 38281
+    },
+    {
+      "path": "nav-debug.png",
+      "sha256": "d6875258c7d091819a3cbacd8b62ef094b8e0a8c6f587982dabdcf7211327202",
+      "bytes": 459166
+    }
+  ],
+  "tool": {
+    "name": "map_nav.py",
+    "version": "1.1.3"
+  },
+  "map": "grove",
+  "cell": 4,
+  "starts": [
+    {
+      "kind": "spawn",
+      "id": "west",
+      "point": [
+        52.0,
+        177.0
+      ],
+      "reachable": true,
+      "steps": 0,
+      "node": [
+        50.0,
+        178.0
+      ],
+      "reason": null
+    }
+  ],
+  "targets": [
+    {
+      "kind": "interaction",
+      "id": "spring",
+      "point": [
+        313.0,
+        95.0
+      ],
+      "reachable": true,
+      "steps": 75,
+      "node": [
+        290.0,
+        98.0
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "chest",
+      "point": [
+        313.0,
+        285.0
+      ],
+      "reachable": true,
+      "steps": 81,
+      "node": [
+        294.0,
+        278.0
+      ],
+      "reason": null
+    },
+    {
+      "kind": "interaction",
+      "id": "gate",
+      "point": [
+        554.0,
+        181.0
+      ],
+      "reachable": true,
+      "steps": 154,
+      "node": [
+        538.0,
+        166.0
+      ],
+      "reason": null
+    }
+  ],
+  "links": [],
+  "thinGaps": [],
+  "unreachablePockets": [],
+  "bundleNav": {
+    "cell": 4,
+    "grid": "nav-grid.json"
+  },
+  "problems": [
+    {
+      "severity": "warning",
+      "path": "$.nav.cell",
+      "message": "nav.cell 8 differs from max(1, round(actorRadius/2)) = 4, which map_nav uses",
+      "code": "rule"
+    }
+  ]
+}

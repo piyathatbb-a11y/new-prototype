@@ -1,0 +1,9 @@
+Create exactly ONE square image (1024x1024).
+
+Style: premium 16-bit pixel art (SNES era) for high-detail fantasy pixel-art action RPG, crisp visible chunky pixels, limited palette, strong dark outline, 3-tone cel shading, no smooth gradients, no blur. No text, no letters, no numbers, no logo, no watermark, no signature, no UI, no border, no frame, no grid.
+
+Subject: hulking ancient stone golem, side view (profile to three-quarter), clearly FACING LEFT: their face, gaze and chest turn toward the LEFT edge of the image; forward is LEFT and their back is toward the RIGHT edge. Slightly hunched massive fantasy stone sentinel automaton mossy blue-black stone plating, gigantic clenched fists, old gold geometric rim around shoulder pauldrons, fire amber crystal core, glowing amber visor beneath a helmet with two golden horns, powerful stance, same game as ornate fantasy silver knight.
+
+Size and position: one single figure, the top of the figure (including hair, headgear, raised weapons and effects) about 14 percent below the top edge of the canvas and its lowest point about 8 percent above the bottom edge (the figure about 78 percent of the canvas height), centred horizontally, generous empty magenta margin on every side, nothing touching or crossing the edges. The whole figure is drawn with solid, fully opaque pixels: no transparency, no semi-transparent glow, no soft aura, nothing blended with the background.
+
+Background: solid flat pure magenta #FF00FF everywhere outside the character, no shadow, no ground, no glow on the background.

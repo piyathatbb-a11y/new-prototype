@@ -1,0 +1,157 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.1.3"
+  },
+  "created": "2026-12-30T07:19:36.011Z",
+  "name": "Thorn",
+  "subject": "fantasy moss wolf",
+  "identity_recap": "fantasy moss wolf (snarling stocky four-legged forest wolf with a mane of thorny dark evergreen leaves, black-blue fur, light moss and golden thorn tips, orange eyes, large claws, crouching to pounce to left, closed silhouette, elegant fantasy beast)",
+  "facing": "left",
+  "view": "side view (profile to three-quarter)",
+  "finish": "pixel",
+  "class": "mob",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 471,
+    "top_margin_px": 406,
+    "lead_px": 100,
+    "preset": "mob",
+    "subject_bbox": [
+      242,
+      406,
+      982,
+      877
+    ],
+    "anchor": [
+      573.0,
+      877.0
+    ],
+    "opaque_area_px": 212286,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "39177940a7e2db6f3ad17dea106112b14af7881493c5f37d6a8b44d836225b20",
+      "bytes": 349432,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "7162ed5d024efc83e5321730a9820693001233a0571b62b6fdfdeab3a2c72101",
+      "bytes": 406227,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "48df8763683d963847bd61e50ab3f591ed8a3abed94d3caeaf769373a05a8b6c",
+      "bytes": 1409882,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "a1386c54f4191527518a5bb07e54eb3799fe5a844cd54f7d7b7ed5205e0c22ae",
+      "bytes": 957
+    },
+    "prompt": null
+  },
+  "references": [],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      214,
+      357,
+      1213,
+      993
+    ],
+    "crop_box": [
+      208,
+      351,
+      1219,
+      999
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.7405660377358491,
+    "offset": [
+      83.60613207547169,
+      141.6179245283019
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 3501,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host_image",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "Thorn.png",
+    "source_sha256": "48df8763683d963847bd61e50ab3f591ed8a3abed94d3caeaf769373a05a8b6c",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        252.0,
+        2.0,
+        250.0
+      ],
+      "source": "border_median",
+      "valid": true,
+      "ring_share": 1.0,
+      "coverage": 0.751283929702464,
+      "distance_from_declared": 6.16
+    },
+    "quality": "soft",
+    "interior_despill": true,
+    "qa": {
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.02236248826604154,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 389894
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

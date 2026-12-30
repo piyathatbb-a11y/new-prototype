@@ -1,0 +1,31 @@
+{
+  "sprite": "Wisp.png",
+  "who": "a flying violet and gold owl with a white face mask and bright cyan gem on the chest",
+  "view": "in side view, facing LEFT",
+  "measure": [
+    37,
+    18,
+    64,
+    44
+  ],
+  "keep": "retain exact colors, direction, scale and shape of face. Always in the air, talons tucked. Two wings.",
+  "moves": {
+    "stance": {
+      "what": "six strong key poses for a battle stance and anticipation, facing left",
+      "keys": [
+        "Both wings reach high above the body, feather tips point up.",
+        "Both wings spread out at shoulder height, feather tips bending up.",
+        "Both wings reach down below the body, feather tips pointing toward the ground.",
+        "The wings fold tight beside the body, tips down and angled back.",
+        "The wings open out and up like a V.",
+        "The owl dives to the left with wings swept behind it and talons extended to attack."
+      ],
+      "order": "k1 k2 k3 k4 k5 k6"
+    }
+  },
+  "sheets": {
+    "k": {
+      "keys": "stance"
+    }
+  }
+}

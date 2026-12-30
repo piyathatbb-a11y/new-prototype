@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit Hunter • ลานซ้อม</title>
+<link rel="stylesheet" href="game.css">
+<style>
+body{overflow:auto;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 20%,#163552,#030d19)}
+main{width:min(96%,1080px,136vh);margin:1em auto}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:.6em;width:100%;flex-wrap:wrap}
+h1{color:var(--amber);font:700 1.2em monospace;letter-spacing:.07em}
+header a{color:var(--ice);text-underline-offset:.25em}
+#land{position:relative;aspect-ratio:16/9;width:100%;margin:1em auto;box-shadow:0 0 0 2px #ad8a4d;overflow:hidden}
+#land:after{background:none}
+nav button{flex:auto}select{padding:.48em 1em;font:inherit;background:#071c2d;color:var(--ice);border:1px solid #5e8197}
+#label{position:absolute;top:4%;left:3%;background:#04192cdc;color:#fff2cd;padding:.42em .85em;border-left:3px solid #ffc65c;font-size:clamp(12px,2.1vw,21px)}
+p{color:#bcd3df}
+@media(max-width:620px){main{margin-top:1.5em}nav button{flex:1 1 35%}}
+</style></head>
+<body>
+<main>
+<header><h1>UNIT HUNTER · 02</h1><select aria-label="เลือกคู่ซ้อม"><option value="Thorn">หมาป่าหนาม</option><option value="Wisp">นกฮูกรัตติกาล</option><option value="Atlas">แอตลาส</option></select><a href="/">เข้าเกม</a></header>
+<div id="land"><div id="art"></div><div id="actors"></div><div id="label">ท่าเตรียมพร้อม</div></div>
+<nav><button>ฟันประกาย</button><button>ทลายเกราะ</button><button>โล่ผลึก</button><button class="gold">ดาบพิพากษา</button><button>ปัดป้องและสวน</button><button>เล่นวนทุกท่า</button></nav>
+<p>ลานซ้อมภาพเคลื่อนไหว · เลือกคู่ซ้อมเพื่อดูท่าเตรียมพร้อม หรือเลือกท่าด้านล่างเพื่อทดลองเอฟเฟกต์แบบไม่มีเสียง</p>
+</main>
+<script type="module">
+import {createStage} from './stage.mjs'
+const host=document.querySelector('#actors'),pick=document.querySelector('select'),buttons=[...document.querySelectorAll('nav button')],label=document.querySelector('#label')
+const stage=createStage(host,k=>k+'.png',{calm:false},()=>{})
+const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms))
+let id=0,loop=false
+function reset(){
+  id++;label.textContent='ท่าเตรียมพร้อม';stage.mount(pick.value)
+  buttons[5].textContent=loop?'หยุด':'เล่นวนทุกท่า'
+}
+pick.onchange=()=>{loop=false;reset()}
+function animate(t){stage.tick(t);requestAnimationFrame(animate)}
+async function demo(i,n){
+  label.textContent=buttons[i].textContent
+  stage.charge(i===4,i,false)
+  await pause(760)
+  if(id!==n)return
+  await stage.play(i===4?{defense:true,rank:2,counter:7,damage:0}:{skill:i,rank:2,damage:[27,57,14,105][i],ok:true},()=>{})
+  if(id===n)label.textContent='ท่าเตรียมพร้อม'
+}
+buttons.forEach((b,i)=>b.onclick=async()=>{
+  loop=i===5&&!loop; reset()
+  const n=id
+  if(i!==5)return demo(i,n)
+  for(let k=0;loop&&n===id;k++){
+    await demo(k%5,n)
+    await pause(780)
+    if(n===id&&k%5===4){pick.selectedIndex=(pick.selectedIndex+1)%3;stage.mount(pick.value);await pause(1650)}
+  }
+})
+reset();requestAnimationFrame(animate)
+</script>
+</body></html>

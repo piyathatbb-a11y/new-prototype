@@ -1,0 +1,157 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.1.3"
+  },
+  "created": "2026-12-30T07:19:40.387Z",
+  "name": "Atlas",
+  "subject": "hulking ancient stone golem",
+  "identity_recap": "hulking ancient stone golem (slightly hunched massive fantasy stone sentinel automaton mossy blue-black stone plating, gigantic clenched fists, old gold geometric rim around shoulder pauldrons, fire amber crystal core, glowing amber visor beneath a helmet with two golden horns, powerful stance, same game as ornate fantasy silver knight)",
+  "facing": "left",
+  "view": "side view (profile to three-quarter)",
+  "finish": "pixel",
+  "class": "boss",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 728,
+    "top_margin_px": 221,
+    "lead_px": 0,
+    "preset": "boss",
+    "subject_bbox": [
+      157,
+      221,
+      867,
+      949
+    ],
+    "anchor": [
+      504.0,
+      949.0
+    ],
+    "opaque_area_px": 340622,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "44c650cc7a30c663448875152d88dbc608f3a8194bd9b13a90e04c180cde438c",
+      "bytes": 561956,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "87e921d6bb8955a53751b9414f3aff6dceb3bf520b966d9b9c3757e0c91f07a5",
+      "bytes": 652893,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "3fd91e65a59616a0aa2b52048b9177c2cf3d6839c5827bb95d9b9c198fb046c4",
+      "bytes": 1600164,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "205db0da70f89e0285502b869100e0d45e8a90a2f7db4d621f9ad2b97fd9ed1c",
+      "bytes": 1134
+    },
+    "prompt": null
+  },
+  "references": [],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      105,
+      159,
+      1083,
+      1163
+    ],
+    "crop_box": [
+      99,
+      153,
+      1089,
+      1169
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.7250996015936255,
+    "offset": [
+      81.29083665338646,
+      105.70916334661354
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 3625,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host_image",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "Atlas.png",
+    "source_sha256": "3fd91e65a59616a0aa2b52048b9177c2cf3d6839c5827bb95d9b9c198fb046c4",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        252.0,
+        2.0,
+        250.0
+      ],
+      "source": "border_median",
+      "valid": true,
+      "ring_share": 1.0,
+      "coverage": 0.5855088278910994,
+      "distance_from_declared": 6.16
+    },
+    "quality": "soft",
+    "interior_despill": false,
+    "qa": {
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.011995136774377994,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 650597
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

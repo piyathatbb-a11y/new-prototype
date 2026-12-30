@@ -1,0 +1,31 @@
+{
+  "sprite": "Thorn.png",
+  "who": "a black wolf with a big mane of dark green leaves and golden thorn tips",
+  "view": "in side view, facing LEFT",
+  "measure": [
+    5,
+    24,
+    37,
+    57
+  ],
+  "keep": "same length and height, leaf mane and paws, four legs only, head facing left, one black tail",
+  "moves": {
+    "stance": {
+      "what": "six strong key poses for a battle stance and anticipation, facing left",
+      "keys": [
+        "Lowers his shoulders to snarl, tail curves high.",
+        "Head and shoulders rise, mouth closed, ears pricked up.",
+        "Tilts head up, jaws wide open howling, tail extends out behind.",
+        "Head reaches toward the ground, tail low, he prepares to leap.",
+        "Pouncing forward in the air with both front paws extended in front and hind legs stretched back, jaws wide and snarling.",
+        "He lands crouched low over his front paws, ears back."
+      ],
+      "order": "k1 k2 k3 k4 k5 k6"
+    }
+  },
+  "sheets": {
+    "k": {
+      "keys": "stance"
+    }
+  }
+}

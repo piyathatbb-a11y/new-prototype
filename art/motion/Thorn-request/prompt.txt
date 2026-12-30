@@ -1,0 +1,19 @@
+Create exactly ONE image of 1536 x 1024 points: a sheet with six drawings of one figure, two rows of three, read from left to right, then the next row.
+
+The FIRST attached picture is the finished sprite of this figure, enlarged, already accepted: a black wolf with a big mane of dark green leaves and golden thorn tips. All six drawings are this same figure by the same hand, in side view, facing LEFT, with the same shapes, materials, markings and colours, the same outline, the same face and the same amount of detail.
+
+The SECOND attached picture is exactly as large as your sheet and shows the same figure once, at the size it must have in your sheet, on square pixels of 4 x 4 points. It is only a measure: head, body, limbs and held things of all drawings are exactly as large as there. Do not repeat its stance: every drawing has a pose of its own.
+
+The sheet shows six strong key poses for a battle stance and anticipation, facing left:
+1. Lowers his shoulders to snarl, tail curves high.
+2. Head and shoulders rise, mouth closed, ears pricked up.
+3. Tilts head up, jaws wide open howling, tail extends out behind.
+4. Head reaches toward the ground, tail low, he prepares to leap.
+5. Pouncing forward in the air with both front paws extended in front and hind legs stretched back, jaws wide and snarling.
+6. He lands crouched low over his front paws, ears back.
+
+In every drawing: same length and height, leaf mane and paws, four legs only, head facing left, one black tail.
+
+What stands on the ground stands on one invisible line in each row; what is in the air hangs above that line. There is empty ground between the drawings: none touches its neighbour or the edge, nothing is cut off. Clear strong silhouettes and true weight, like the key drawings of a master animator: the hips lead, loose cloth, hair and tails follow a moment later.
+
+Crisp pixel art in exactly the manner of the finished sprite: the same number of clear tones to a material, clusters of the same size, the same kind of outline, strong contrast. No blur, no motion blur, no soft gradients, no glow, no grain, no dithering, no single stray pixels. The ground is one flat colour, pure magenta (255, 0, 255), everywhere, also between the limbs. No magenta on the figure. No shadow, no dust, no sparks, no arc of a blow, no text, no numbers, no frames, no lines between the drawings.

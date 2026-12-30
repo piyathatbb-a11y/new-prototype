@@ -1,0 +1,42 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "1.1.3"
+ },
+ "name": "rest",
+ "frames": null,
+ "picked": {
+  "mode": "breath",
+  "rowTakenOut": 59,
+  "cost": 24,
+  "cellsThatChange": 7917
+ },
+ "videoFrames": [],
+ "flipped": false,
+ "trimmedTo": null,
+ "madeFrom": {
+  "sprite": "public\\Wisp.png",
+  "sha256": "74394b8a01f5ba70cfaca84d605368a4c09d9902b75ccea81fba70892ba55c6f"
+ },
+ "durationsMs": [
+  620,
+  520
+ ],
+ "totalMs": 1140,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  112,
+  78
+ ],
+ "anchor": [
+  79.0,
+  74.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  7917,
+  7917
+ ]
+}

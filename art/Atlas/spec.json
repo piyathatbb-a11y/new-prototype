@@ -1,0 +1,22 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "Atlas",
+  "subject": "hulking ancient stone golem",
+  "identity": "slightly hunched massive fantasy stone sentinel automaton mossy blue-black stone plating, gigantic clenched fists, old gold geometric rim around shoulder pauldrons, fire amber crystal core, glowing amber visor beneath a helmet with two golden horns, powerful stance, same game as ornate fantasy silver knight",
+  "pose": null,
+  "recap": "hulking ancient stone golem (slightly hunched massive fantasy stone sentinel automaton mossy blue-black stone plating, gigantic clenched fists, old gold geometric rim around shoulder pauldrons, fire amber crystal core, glowing amber visor beneath a helmet with two golden horns, powerful stance, same game as ornate fantasy silver knight)",
+  "facing": "left",
+  "facing_parts": null,
+  "view": null,
+  "class": "boss",
+  "finish": "pixel",
+  "key": "#FF00FF",
+  "genre": "high-detail fantasy pixel-art action RPG",
+  "pronoun": "they",
+  "identity_ref": null,
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

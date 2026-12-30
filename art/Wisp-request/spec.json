@@ -1,0 +1,22 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "Wisp",
+  "subject": "floating spectral owl guardian",
+  "identity": "ornate ivory owl mask, huge glowing gold eyes, spread dark violet feathered wings with gold tips, small turquoise talons, bright blue breast gem, mystical airborne attack posture",
+  "pose": null,
+  "recap": null,
+  "facing": "left",
+  "facing_parts": null,
+  "view": null,
+  "class": "mob",
+  "finish": "pixel",
+  "key": "#FF00FF",
+  "genre": "high-detail fantasy pixel-art action RPG",
+  "pronoun": "they",
+  "identity_ref": null,
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}
